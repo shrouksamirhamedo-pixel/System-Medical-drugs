@@ -1,0 +1,1125 @@
+{
+    "inventory": {
+        "Paracetamol": {
+            "qty": 100,
+            "expiry": "2026-12-31",
+            "price": 50
+        },
+        "Aspirin 100mg - Batch 1": {
+            "qty": 251,
+            "price": 16,
+            "expiry": "2027-02-01"
+        },
+        "Congestal - Batch 2": {
+            "qty": 252,
+            "price": 17,
+            "expiry": "2027-03-01"
+        },
+        "Brufen 400mg - Batch 3": {
+            "qty": 253,
+            "price": 18,
+            "expiry": "2027-04-01"
+        },
+        "Augmentin 1g - Batch 4": {
+            "qty": 254,
+            "price": 19,
+            "expiry": "2027-05-01"
+        },
+        "Cataflam 50mg - Batch 5": {
+            "qty": 255,
+            "price": 20,
+            "expiry": "2027-06-01"
+        },
+        "Antinal - Batch 6": {
+            "qty": 256,
+            "price": 21,
+            "expiry": "2027-07-01"
+        },
+        "Zyrtec - Batch 7": {
+            "qty": 257,
+            "price": 22,
+            "expiry": "2027-08-01"
+        },
+        "Controloc 40mg - Batch 8": {
+            "qty": 258,
+            "price": 23,
+            "expiry": "2027-09-01"
+        },
+        "Amaryl 2mg - Batch 9": {
+            "qty": 259,
+            "price": 24,
+            "expiry": "2027-10-01"
+        },
+        "Voltaren Gel - Batch 10": {
+            "qty": 260,
+            "price": 25,
+            "expiry": "2027-11-01"
+        },
+        "Excedrin - Batch 11": {
+            "qty": 261,
+            "price": 26,
+            "expiry": "2027-12-01"
+        },
+        "Adol - Batch 12": {
+            "qty": 262,
+            "price": 27,
+            "expiry": "2027-01-01"
+        },
+        "Flurest - Batch 13": {
+            "qty": 263,
+            "price": 28,
+            "expiry": "2027-02-01"
+        },
+        "Gaviscon Liquid - Batch 14": {
+            "qty": 264,
+            "price": 29,
+            "expiry": "2027-03-01"
+        },
+        "Maalox - Batch 15": {
+            "qty": 265,
+            "price": 30,
+            "expiry": "2027-04-01"
+        },
+        "Ketofan - Batch 16": {
+            "qty": 266,
+            "price": 31,
+            "expiry": "2027-05-01"
+        },
+        "Doliprane - Batch 17": {
+            "qty": 267,
+            "price": 32,
+            "expiry": "2027-06-01"
+        },
+        "Nexium - Batch 18": {
+            "qty": 268,
+            "price": 33,
+            "expiry": "2027-07-01"
+        },
+        "Motilium - Batch 19": {
+            "qty": 269,
+            "price": 34,
+            "expiry": "2027-08-01"
+        },
+        "Panadol Advance - Batch 20": {
+            "qty": 270,
+            "price": 35,
+            "expiry": "2027-09-01"
+        },
+        "Aspirin 100mg - Batch 21": {
+            "qty": 271,
+            "price": 36,
+            "expiry": "2027-10-01"
+        },
+        "Congestal - Batch 22": {
+            "qty": 272,
+            "price": 37,
+            "expiry": "2027-11-01"
+        },
+        "Brufen 400mg - Batch 23": {
+            "qty": 273,
+            "price": 38,
+            "expiry": "2027-12-01"
+        },
+        "Augmentin 1g - Batch 24": {
+            "qty": 274,
+            "price": 39,
+            "expiry": "2027-01-01"
+        },
+        "Cataflam 50mg - Batch 25": {
+            "qty": 275,
+            "price": 40,
+            "expiry": "2027-02-01"
+        },
+        "Antinal - Batch 26": {
+            "qty": 276,
+            "price": 41,
+            "expiry": "2027-03-01"
+        },
+        "Zyrtec - Batch 27": {
+            "qty": 277,
+            "price": 42,
+            "expiry": "2027-04-01"
+        },
+        "Controloc 40mg - Batch 28": {
+            "qty": 278,
+            "price": 43,
+            "expiry": "2027-05-01"
+        },
+        "Amaryl 2mg - Batch 29": {
+            "qty": 279,
+            "price": 44,
+            "expiry": "2027-06-01"
+        },
+        "Voltaren Gel - Batch 30": {
+            "qty": 280,
+            "price": 45,
+            "expiry": "2027-07-01"
+        },
+        "Excedrin - Batch 31": {
+            "qty": 281,
+            "price": 46,
+            "expiry": "2027-08-01"
+        },
+        "Adol - Batch 32": {
+            "qty": 282,
+            "price": 47,
+            "expiry": "2027-09-01"
+        },
+        "Flurest - Batch 33": {
+            "qty": 283,
+            "price": 48,
+            "expiry": "2027-10-01"
+        },
+        "Gaviscon Liquid - Batch 34": {
+            "qty": 284,
+            "price": 49,
+            "expiry": "2027-11-01"
+        },
+        "Maalox - Batch 35": {
+            "qty": 285,
+            "price": 50,
+            "expiry": "2027-12-01"
+        },
+        "Ketofan - Batch 36": {
+            "qty": 286,
+            "price": 51,
+            "expiry": "2027-01-01"
+        },
+        "Doliprane - Batch 37": {
+            "qty": 287,
+            "price": 52,
+            "expiry": "2027-02-01"
+        },
+        "Nexium - Batch 38": {
+            "qty": 288,
+            "price": 53,
+            "expiry": "2027-03-01"
+        },
+        "Motilium - Batch 39": {
+            "qty": 289,
+            "price": 54,
+            "expiry": "2027-04-01"
+        },
+        "Panadol Advance - Batch 40": {
+            "qty": 290,
+            "price": 55,
+            "expiry": "2027-05-01"
+        },
+        "Aspirin 100mg - Batch 41": {
+            "qty": 291,
+            "price": 56,
+            "expiry": "2027-06-01"
+        },
+        "Congestal - Batch 42": {
+            "qty": 292,
+            "price": 57,
+            "expiry": "2027-07-01"
+        },
+        "Brufen 400mg - Batch 43": {
+            "qty": 293,
+            "price": 58,
+            "expiry": "2027-08-01"
+        },
+        "Augmentin 1g - Batch 44": {
+            "qty": 294,
+            "price": 59,
+            "expiry": "2027-09-01"
+        },
+        "Cataflam 50mg - Batch 45": {
+            "qty": 295,
+            "price": 60,
+            "expiry": "2027-10-01"
+        },
+        "Antinal - Batch 46": {
+            "qty": 296,
+            "price": 61,
+            "expiry": "2027-11-01"
+        },
+        "Zyrtec - Batch 47": {
+            "qty": 297,
+            "price": 62,
+            "expiry": "2027-12-01"
+        },
+        "Controloc 40mg - Batch 48": {
+            "qty": 298,
+            "price": 63,
+            "expiry": "2027-01-01"
+        },
+        "Amaryl 2mg - Batch 49": {
+            "qty": 299,
+            "price": 64,
+            "expiry": "2027-02-01"
+        },
+        "Voltaren Gel - Batch 50": {
+            "qty": 300,
+            "price": 15,
+            "expiry": "2027-03-01"
+        },
+        "Excedrin - Batch 51": {
+            "qty": 301,
+            "price": 16,
+            "expiry": "2027-04-01"
+        },
+        "Adol - Batch 52": {
+            "qty": 302,
+            "price": 17,
+            "expiry": "2027-05-01"
+        },
+        "Flurest - Batch 53": {
+            "qty": 303,
+            "price": 18,
+            "expiry": "2027-06-01"
+        },
+        "Gaviscon Liquid - Batch 54": {
+            "qty": 304,
+            "price": 19,
+            "expiry": "2027-07-01"
+        },
+        "Maalox - Batch 55": {
+            "qty": 305,
+            "price": 20,
+            "expiry": "2027-08-01"
+        },
+        "Ketofan - Batch 56": {
+            "qty": 306,
+            "price": 21,
+            "expiry": "2027-09-01"
+        },
+        "Doliprane - Batch 57": {
+            "qty": 307,
+            "price": 22,
+            "expiry": "2027-10-01"
+        },
+        "Nexium - Batch 58": {
+            "qty": 308,
+            "price": 23,
+            "expiry": "2027-11-01"
+        },
+        "Motilium - Batch 59": {
+            "qty": 309,
+            "price": 24,
+            "expiry": "2027-12-01"
+        },
+        "Panadol Advance - Batch 60": {
+            "qty": 310,
+            "price": 25,
+            "expiry": "2027-01-01"
+        },
+        "Aspirin 100mg - Batch 61": {
+            "qty": 311,
+            "price": 26,
+            "expiry": "2027-02-01"
+        },
+        "Congestal - Batch 62": {
+            "qty": 312,
+            "price": 27,
+            "expiry": "2027-03-01"
+        },
+        "Brufen 400mg - Batch 63": {
+            "qty": 313,
+            "price": 28,
+            "expiry": "2027-04-01"
+        },
+        "Augmentin 1g - Batch 64": {
+            "qty": 314,
+            "price": 29,
+            "expiry": "2027-05-01"
+        },
+        "Cataflam 50mg - Batch 65": {
+            "qty": 315,
+            "price": 30,
+            "expiry": "2027-06-01"
+        },
+        "Antinal - Batch 66": {
+            "qty": 316,
+            "price": 31,
+            "expiry": "2027-07-01"
+        },
+        "Zyrtec - Batch 67": {
+            "qty": 317,
+            "price": 32,
+            "expiry": "2027-08-01"
+        },
+        "Controloc 40mg - Batch 68": {
+            "qty": 318,
+            "price": 33,
+            "expiry": "2027-09-01"
+        },
+        "Amaryl 2mg - Batch 69": {
+            "qty": 319,
+            "price": 34,
+            "expiry": "2027-10-01"
+        },
+        "Voltaren Gel - Batch 70": {
+            "qty": 320,
+            "price": 35,
+            "expiry": "2027-11-01"
+        },
+        "Excedrin - Batch 71": {
+            "qty": 321,
+            "price": 36,
+            "expiry": "2027-12-01"
+        },
+        "Adol - Batch 72": {
+            "qty": 322,
+            "price": 37,
+            "expiry": "2027-01-01"
+        },
+        "Flurest - Batch 73": {
+            "qty": 323,
+            "price": 38,
+            "expiry": "2027-02-01"
+        },
+        "Gaviscon Liquid - Batch 74": {
+            "qty": 324,
+            "price": 39,
+            "expiry": "2027-03-01"
+        },
+        "Maalox - Batch 75": {
+            "qty": 325,
+            "price": 40,
+            "expiry": "2027-04-01"
+        },
+        "Ketofan - Batch 76": {
+            "qty": 326,
+            "price": 41,
+            "expiry": "2027-05-01"
+        },
+        "Doliprane - Batch 77": {
+            "qty": 327,
+            "price": 42,
+            "expiry": "2027-06-01"
+        },
+        "Nexium - Batch 78": {
+            "qty": 328,
+            "price": 43,
+            "expiry": "2027-07-01"
+        },
+        "Motilium - Batch 79": {
+            "qty": 329,
+            "price": 44,
+            "expiry": "2027-08-01"
+        },
+        "Panadol Advance - Batch 80": {
+            "qty": 330,
+            "price": 45,
+            "expiry": "2027-09-01"
+        },
+        "Aspirin 100mg - Batch 81": {
+            "qty": 331,
+            "price": 46,
+            "expiry": "2027-10-01"
+        },
+        "Congestal - Batch 82": {
+            "qty": 332,
+            "price": 47,
+            "expiry": "2027-11-01"
+        },
+        "Brufen 400mg - Batch 83": {
+            "qty": 333,
+            "price": 48,
+            "expiry": "2027-12-01"
+        },
+        "Augmentin 1g - Batch 84": {
+            "qty": 334,
+            "price": 49,
+            "expiry": "2027-01-01"
+        },
+        "Cataflam 50mg - Batch 85": {
+            "qty": 335,
+            "price": 50,
+            "expiry": "2027-02-01"
+        },
+        "Antinal - Batch 86": {
+            "qty": 336,
+            "price": 51,
+            "expiry": "2027-03-01"
+        },
+        "Zyrtec - Batch 87": {
+            "qty": 337,
+            "price": 52,
+            "expiry": "2027-04-01"
+        },
+        "Controloc 40mg - Batch 88": {
+            "qty": 338,
+            "price": 53,
+            "expiry": "2027-05-01"
+        },
+        "Amaryl 2mg - Batch 89": {
+            "qty": 339,
+            "price": 54,
+            "expiry": "2027-06-01"
+        },
+        "Voltaren Gel - Batch 90": {
+            "qty": 340,
+            "price": 55,
+            "expiry": "2027-07-01"
+        },
+        "Excedrin - Batch 91": {
+            "qty": 341,
+            "price": 56,
+            "expiry": "2027-08-01"
+        },
+        "Adol - Batch 92": {
+            "qty": 342,
+            "price": 57,
+            "expiry": "2027-09-01"
+        },
+        "Flurest - Batch 93": {
+            "qty": 343,
+            "price": 58,
+            "expiry": "2027-10-01"
+        },
+        "Gaviscon Liquid - Batch 94": {
+            "qty": 344,
+            "price": 59,
+            "expiry": "2027-11-01"
+        },
+        "Maalox - Batch 95": {
+            "qty": 345,
+            "price": 60,
+            "expiry": "2027-12-01"
+        },
+        "Ketofan - Batch 96": {
+            "qty": 346,
+            "price": 61,
+            "expiry": "2027-01-01"
+        },
+        "Doliprane - Batch 97": {
+            "qty": 347,
+            "price": 62,
+            "expiry": "2027-02-01"
+        },
+        "Nexium - Batch 98": {
+            "qty": 348,
+            "price": 63,
+            "expiry": "2027-03-01"
+        },
+        "Motilium - Batch 99": {
+            "qty": 349,
+            "price": 64,
+            "expiry": "2027-04-01"
+        },
+        "Panadol Advance - Batch 100": {
+            "qty": 250,
+            "price": 15,
+            "expiry": "2027-05-01"
+        },
+        "Aspirin 100mg - Batch 101": {
+            "qty": 251,
+            "price": 16,
+            "expiry": "2027-06-01"
+        },
+        "Congestal - Batch 102": {
+            "qty": 252,
+            "price": 17,
+            "expiry": "2027-07-01"
+        },
+        "Brufen 400mg - Batch 103": {
+            "qty": 253,
+            "price": 18,
+            "expiry": "2027-08-01"
+        },
+        "Augmentin 1g - Batch 104": {
+            "qty": 254,
+            "price": 19,
+            "expiry": "2027-09-01"
+        },
+        "Cataflam 50mg - Batch 105": {
+            "qty": 255,
+            "price": 20,
+            "expiry": "2027-10-01"
+        },
+        "Antinal - Batch 106": {
+            "qty": 256,
+            "price": 21,
+            "expiry": "2027-11-01"
+        },
+        "Zyrtec - Batch 107": {
+            "qty": 257,
+            "price": 22,
+            "expiry": "2027-12-01"
+        },
+        "Controloc 40mg - Batch 108": {
+            "qty": 258,
+            "price": 23,
+            "expiry": "2027-01-01"
+        },
+        "Amaryl 2mg - Batch 109": {
+            "qty": 259,
+            "price": 24,
+            "expiry": "2027-02-01"
+        },
+        "Voltaren Gel - Batch 110": {
+            "qty": 260,
+            "price": 25,
+            "expiry": "2027-03-01"
+        },
+        "Excedrin - Batch 111": {
+            "qty": 261,
+            "price": 26,
+            "expiry": "2027-04-01"
+        },
+        "Adol - Batch 112": {
+            "qty": 262,
+            "price": 27,
+            "expiry": "2027-05-01"
+        },
+        "Flurest - Batch 113": {
+            "qty": 263,
+            "price": 28,
+            "expiry": "2027-06-01"
+        },
+        "Gaviscon Liquid - Batch 114": {
+            "qty": 264,
+            "price": 29,
+            "expiry": "2027-07-01"
+        },
+        "Maalox - Batch 115": {
+            "qty": 265,
+            "price": 30,
+            "expiry": "2027-08-01"
+        },
+        "Ketofan - Batch 116": {
+            "qty": 266,
+            "price": 31,
+            "expiry": "2027-09-01"
+        },
+        "Doliprane - Batch 117": {
+            "qty": 267,
+            "price": 32,
+            "expiry": "2027-10-01"
+        },
+        "Nexium - Batch 118": {
+            "qty": 268,
+            "price": 33,
+            "expiry": "2027-11-01"
+        },
+        "Motilium - Batch 119": {
+            "qty": 269,
+            "price": 34,
+            "expiry": "2027-12-01"
+        },
+        "Panadol Advance - Batch 120": {
+            "qty": 270,
+            "price": 35,
+            "expiry": "2027-01-01"
+        },
+        "Aspirin 100mg - Batch 121": {
+            "qty": 271,
+            "price": 36,
+            "expiry": "2027-02-01"
+        },
+        "Congestal - Batch 122": {
+            "qty": 272,
+            "price": 37,
+            "expiry": "2027-03-01"
+        },
+        "Brufen 400mg - Batch 123": {
+            "qty": 273,
+            "price": 38,
+            "expiry": "2027-04-01"
+        },
+        "Augmentin 1g - Batch 124": {
+            "qty": 274,
+            "price": 39,
+            "expiry": "2027-05-01"
+        },
+        "Cataflam 50mg - Batch 125": {
+            "qty": 275,
+            "price": 40,
+            "expiry": "2027-06-01"
+        },
+        "Antinal - Batch 126": {
+            "qty": 276,
+            "price": 41,
+            "expiry": "2027-07-01"
+        },
+        "Zyrtec - Batch 127": {
+            "qty": 277,
+            "price": 42,
+            "expiry": "2027-08-01"
+        },
+        "Controloc 40mg - Batch 128": {
+            "qty": 278,
+            "price": 43,
+            "expiry": "2027-09-01"
+        },
+        "Amaryl 2mg - Batch 129": {
+            "qty": 279,
+            "price": 44,
+            "expiry": "2027-10-01"
+        },
+        "Voltaren Gel - Batch 130": {
+            "qty": 280,
+            "price": 45,
+            "expiry": "2027-11-01"
+        },
+        "Excedrin - Batch 131": {
+            "qty": 281,
+            "price": 46,
+            "expiry": "2027-12-01"
+        },
+        "Adol - Batch 132": {
+            "qty": 282,
+            "price": 47,
+            "expiry": "2027-01-01"
+        },
+        "Flurest - Batch 133": {
+            "qty": 283,
+            "price": 48,
+            "expiry": "2027-02-01"
+        },
+        "Gaviscon Liquid - Batch 134": {
+            "qty": 284,
+            "price": 49,
+            "expiry": "2027-03-01"
+        },
+        "Maalox - Batch 135": {
+            "qty": 285,
+            "price": 50,
+            "expiry": "2027-04-01"
+        },
+        "Ketofan - Batch 136": {
+            "qty": 286,
+            "price": 51,
+            "expiry": "2027-05-01"
+        },
+        "Doliprane - Batch 137": {
+            "qty": 287,
+            "price": 52,
+            "expiry": "2027-06-01"
+        },
+        "Nexium - Batch 138": {
+            "qty": 288,
+            "price": 53,
+            "expiry": "2027-07-01"
+        },
+        "Motilium - Batch 139": {
+            "qty": 289,
+            "price": 54,
+            "expiry": "2027-08-01"
+        },
+        "Panadol Advance - Batch 140": {
+            "qty": 290,
+            "price": 55,
+            "expiry": "2027-09-01"
+        },
+        "Aspirin 100mg - Batch 141": {
+            "qty": 291,
+            "price": 56,
+            "expiry": "2027-10-01"
+        },
+        "Congestal - Batch 142": {
+            "qty": 292,
+            "price": 57,
+            "expiry": "2027-11-01"
+        },
+        "Brufen 400mg - Batch 143": {
+            "qty": 293,
+            "price": 58,
+            "expiry": "2027-12-01"
+        },
+        "Augmentin 1g - Batch 144": {
+            "qty": 294,
+            "price": 59,
+            "expiry": "2027-01-01"
+        },
+        "Cataflam 50mg - Batch 145": {
+            "qty": 295,
+            "price": 60,
+            "expiry": "2027-02-01"
+        },
+        "Antinal - Batch 146": {
+            "qty": 296,
+            "price": 61,
+            "expiry": "2027-03-01"
+        },
+        "Zyrtec - Batch 147": {
+            "qty": 297,
+            "price": 62,
+            "expiry": "2027-04-01"
+        },
+        "Controloc 40mg - Batch 148": {
+            "qty": 298,
+            "price": 63,
+            "expiry": "2027-05-01"
+        },
+        "Amaryl 2mg - Batch 149": {
+            "qty": 299,
+            "price": 64,
+            "expiry": "2027-06-01"
+        },
+        "Voltaren Gel - Batch 150": {
+            "qty": 300,
+            "price": 15,
+            "expiry": "2027-07-01"
+        },
+        "Excedrin - Batch 151": {
+            "qty": 301,
+            "price": 16,
+            "expiry": "2027-08-01"
+        },
+        "Adol - Batch 152": {
+            "qty": 302,
+            "price": 17,
+            "expiry": "2027-09-01"
+        },
+        "Flurest - Batch 153": {
+            "qty": 303,
+            "price": 18,
+            "expiry": "2027-10-01"
+        },
+        "Gaviscon Liquid - Batch 154": {
+            "qty": 304,
+            "price": 19,
+            "expiry": "2027-11-01"
+        },
+        "Maalox - Batch 155": {
+            "qty": 305,
+            "price": 20,
+            "expiry": "2027-12-01"
+        },
+        "Ketofan - Batch 156": {
+            "qty": 306,
+            "price": 21,
+            "expiry": "2027-01-01"
+        },
+        "Doliprane - Batch 157": {
+            "qty": 307,
+            "price": 22,
+            "expiry": "2027-02-01"
+        },
+        "Nexium - Batch 158": {
+            "qty": 308,
+            "price": 23,
+            "expiry": "2027-03-01"
+        },
+        "Motilium - Batch 159": {
+            "qty": 309,
+            "price": 24,
+            "expiry": "2027-04-01"
+        },
+        "Panadol Advance - Batch 160": {
+            "qty": 310,
+            "price": 25,
+            "expiry": "2027-05-01"
+        },
+        "Aspirin 100mg - Batch 161": {
+            "qty": 311,
+            "price": 26,
+            "expiry": "2027-06-01"
+        },
+        "Congestal - Batch 162": {
+            "qty": 312,
+            "price": 27,
+            "expiry": "2027-07-01"
+        },
+        "Brufen 400mg - Batch 163": {
+            "qty": 313,
+            "price": 28,
+            "expiry": "2027-08-01"
+        },
+        "Augmentin 1g - Batch 164": {
+            "qty": 314,
+            "price": 29,
+            "expiry": "2027-09-01"
+        },
+        "Cataflam 50mg - Batch 165": {
+            "qty": 315,
+            "price": 30,
+            "expiry": "2027-10-01"
+        },
+        "Antinal - Batch 166": {
+            "qty": 316,
+            "price": 31,
+            "expiry": "2027-11-01"
+        },
+        "Zyrtec - Batch 167": {
+            "qty": 317,
+            "price": 32,
+            "expiry": "2027-12-01"
+        },
+        "Controloc 40mg - Batch 168": {
+            "qty": 318,
+            "price": 33,
+            "expiry": "2027-01-01"
+        },
+        "Amaryl 2mg - Batch 169": {
+            "qty": 319,
+            "price": 34,
+            "expiry": "2027-02-01"
+        },
+        "Voltaren Gel - Batch 170": {
+            "qty": 320,
+            "price": 35,
+            "expiry": "2027-03-01"
+        },
+        "Excedrin - Batch 171": {
+            "qty": 321,
+            "price": 36,
+            "expiry": "2027-04-01"
+        },
+        "Adol - Batch 172": {
+            "qty": 322,
+            "price": 37,
+            "expiry": "2027-05-01"
+        },
+        "Flurest - Batch 173": {
+            "qty": 323,
+            "price": 38,
+            "expiry": "2027-06-01"
+        },
+        "Gaviscon Liquid - Batch 174": {
+            "qty": 324,
+            "price": 39,
+            "expiry": "2027-07-01"
+        },
+        "Maalox - Batch 175": {
+            "qty": 325,
+            "price": 40,
+            "expiry": "2027-08-01"
+        },
+        "Ketofan - Batch 176": {
+            "qty": 326,
+            "price": 41,
+            "expiry": "2027-09-01"
+        },
+        "Doliprane - Batch 177": {
+            "qty": 327,
+            "price": 42,
+            "expiry": "2027-10-01"
+        },
+        "Nexium - Batch 178": {
+            "qty": 328,
+            "price": 43,
+            "expiry": "2027-11-01"
+        },
+        "Motilium - Batch 179": {
+            "qty": 329,
+            "price": 44,
+            "expiry": "2027-12-01"
+        },
+        "Panadol Advance - Batch 180": {
+            "qty": 330,
+            "price": 45,
+            "expiry": "2027-01-01"
+        },
+        "Aspirin 100mg - Batch 181": {
+            "qty": 331,
+            "price": 46,
+            "expiry": "2027-02-01"
+        },
+        "Congestal - Batch 182": {
+            "qty": 332,
+            "price": 47,
+            "expiry": "2027-03-01"
+        },
+        "Brufen 400mg - Batch 183": {
+            "qty": 333,
+            "price": 48,
+            "expiry": "2027-04-01"
+        },
+        "Augmentin 1g - Batch 184": {
+            "qty": 334,
+            "price": 49,
+            "expiry": "2027-05-01"
+        },
+        "Cataflam 50mg - Batch 185": {
+            "qty": 335,
+            "price": 50,
+            "expiry": "2027-06-01"
+        },
+        "Antinal - Batch 186": {
+            "qty": 336,
+            "price": 51,
+            "expiry": "2027-07-01"
+        },
+        "Zyrtec - Batch 187": {
+            "qty": 337,
+            "price": 52,
+            "expiry": "2027-08-01"
+        },
+        "Controloc 40mg - Batch 188": {
+            "qty": 338,
+            "price": 53,
+            "expiry": "2027-09-01"
+        },
+        "Amaryl 2mg - Batch 189": {
+            "qty": 339,
+            "price": 54,
+            "expiry": "2027-10-01"
+        },
+        "Voltaren Gel - Batch 190": {
+            "qty": 340,
+            "price": 55,
+            "expiry": "2027-11-01"
+        },
+        "Excedrin - Batch 191": {
+            "qty": 341,
+            "price": 56,
+            "expiry": "2027-12-01"
+        },
+        "Adol - Batch 192": {
+            "qty": 342,
+            "price": 57,
+            "expiry": "2027-01-01"
+        },
+        "Flurest - Batch 193": {
+            "qty": 343,
+            "price": 58,
+            "expiry": "2027-02-01"
+        },
+        "Gaviscon Liquid - Batch 194": {
+            "qty": 344,
+            "price": 59,
+            "expiry": "2027-03-01"
+        },
+        "Maalox - Batch 195": {
+            "qty": 345,
+            "price": 60,
+            "expiry": "2027-04-01"
+        },
+        "Ketofan - Batch 196": {
+            "qty": 346,
+            "price": 61,
+            "expiry": "2027-05-01"
+        },
+        "Doliprane - Batch 197": {
+            "qty": 347,
+            "price": 62,
+            "expiry": "2027-06-01"
+        },
+        "Nexium - Batch 198": {
+            "qty": 348,
+            "price": 63,
+            "expiry": "2027-07-01"
+        },
+        "Motilium - Batch 199": {
+            "qty": 349,
+            "price": 64,
+            "expiry": "2027-08-01"
+        },
+        "Panadol Advance - Batch 200": {
+            "qty": 250,
+            "price": 15,
+            "expiry": "2027-09-01"
+        }
+    },
+    "orders": [
+        {
+            "user": "ahmed",
+            "items": [
+                {
+                    "name": "Paracetamol",
+                    "qty": 7,
+                    "price": 50
+                }
+            ],
+            "status": "في الطريق",
+            "date": "2026-04-22",
+            "rec_name": "ايمن محفوظ",
+            "rec_phone": "01033049133"
+        },
+        {
+            "user": "ahmed",
+            "items": [
+                {
+                    "الصنف": "Brufen 400mg - Batch 3",
+                    "السعر": 18,
+                    "العدد": 13
+                },
+                {
+                    "الصنف": "Paracetamol",
+                    "السعر": 50,
+                    "العدد": 22
+                },
+                {
+                    "الصنف": "Panadol Advance - Batch 60",
+                    "السعر": 25,
+                    "العدد": 25
+                },
+                {
+                    "الصنف": "Augmentin 1g - Batch 64",
+                    "السعر": 29,
+                    "العدد": 18
+                }
+            ],
+            "status": "انتظار",
+            "payment": "كاش",
+            "total": 2481,
+            "comment": "توصيل الاوردر في اسرع وقت ",
+            "date": "2026-04-23 00:37:36.968441"
+        }
+    ],
+    "users": {
+        "shrouk": {
+            "password": "shroukhamedo710rama",
+            "role": "admin",
+            "blacklisted": false
+        },
+        "joe": {
+            "password": "123",
+            "role": "customer",
+            "blacklisted": false
+        },
+        "ahmed": {
+            "password": "000",
+            "role": "customer",
+            "blacklisted": false
+        },
+        "rahma": {
+            "password": "987",
+            "role": "customer",
+            "blacklisted": false
+        },
+        "adam": {
+            "password": "999",
+            "role": "customer",
+            "blacklisted": false
+        },
+        "hanaad": {
+            "password": "2013",
+            "role": "admin",
+            "blacklisted": false
+        },
+        "shroukad": {
+            "password": "2526",
+            "role": "admin",
+            "blacklisted": false
+        },
+        "احمد السيد": {
+            "password": "124",
+            "role": "employee",
+            "emp_code": "2256",
+            "blacklisted": false
+        },
+        "ماجد محمد": {
+            "password": "",
+            "role": "employee",
+            "emp_code": "6983",
+            "blacklisted": false
+        },
+        "السيد عبدالعال": {
+            "password": "",
+            "role": "employee",
+            "emp_code": "8731",
+            "blacklisted": false
+        },
+        "شيماء حسن": {
+            "password": "",
+            "role": "employee",
+            "emp_code": "7509",
+            "blacklisted": false
+        },
+        "يسرا علي": {
+            "password": "",
+            "role": "employee",
+            "emp_code": "5033",
+            "blacklisted": false
+        }
+    },
+    "settings": {
+        "low_stock_threshold": 50
+    }
+}
